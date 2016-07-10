@@ -17,10 +17,12 @@ Details
 
 ##Match between system and the real world
 For help with picking best terminology:
-* Compare counts of results at Google. For example, compare number of results for  acute renal failure and acute kidney injury 
-* Compare counts of results a PubMed. For example, compare number of results for  acute renal failure and acute kidney injury
+* To find what is most commonly used on the Internet
+ * Compare counts of results at Google. For example, compare number of results for [acute renal failure](https://www.google.com/search?q=acute%20renal%20failure) and [acute kidney injury](https://www.google.com/search?q=acute+kidney+injury) 
+ * Compare counts of results a PubMed. For example, compare number of results for [acute renal failure](http://www.ncbi.nlm.nih.gov/pubmed?term=acute%20renal%20failure) and [acute kidney injury](http://www.ncbi.nlm.nih.gov/pubmed/?term=acute+kidney+injury)
 * Find canonical terms and synonyms at  http://www.ncbi.nlm.nih.gov/mesh
 * Place synonymous concepts and abbreviations in parentheses
+[UTH-NCCD (Users' Language)](https://sbmi.uth.edu/nccd/ehrusability/design/guidelines/Principles/language.htm)
 
 ## Flexibility and efficiency of use
 * _**Forms avoid drop downs unless needed for space**_ ([rationale](https://www.nngroup.com/articles/forms-vs-applications/))
@@ -35,6 +37,8 @@ Does secondary content go to a longer document that is authoritative and evidenc
 ## Errors
 * Error prevention - are errors captured before form submission?
 * Error messages and recovery - are messages clear and helpful
+
+[Guidelines](https://www.nngroup.com/articles/error-message-guidelines/)
 
 ## Other items
 * Aesthetic and minimalist design
