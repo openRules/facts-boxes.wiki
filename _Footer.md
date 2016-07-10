@@ -1,0 +1,1 @@
+[Authors](https://github.com/orgs/openRules/teams/facts-boxes/)
