@@ -24,6 +24,7 @@ For help with picking best terminology:
 
 ## Flexibility and efficiency of use
 * _**Forms avoid drop downs unless needed for space**_ ([rationale](https://www.nngroup.com/articles/forms-vs-applications/))
+* _**Numbers should be entered into textboxes**_ ([How](http://stackoverflow.com/questions/25825843/restrict-user-to-put-value-in-range-in-html-input-type-number))
 
 ##Help and documentation
 * [Timing guidelines for exposing hidden content](https://www.nngroup.com/articles/timing-exposing-content/) 
