@@ -1,0 +1,42 @@
+##Standards:
+* Names of project for retrieval by either browsing (front-loaded label) or searching (full words along with associated abbreviations and synonyms)
+* Navigation (including 'home' access), version, date, author
+* Date and summary of what's new at top; details and author at bottom
+* Method that allows tracking of whether the product was evoked
+
+##Recognition rather than recall
+Names and labels:
+* Sort order (topical or alphabetical)
+* Front-loaded
+* Accurate
+* Familiar to all likely users
+* Comprehensive yet concise
+* Layering/revealing additional information such as explanations of help
+Details
+* https://www.nngroup.com/articles/recognition-and-recall/ 
+
+##Match between system and the real world
+For help with picking best terminology:
+* Compare counts of results at Google. For example, compare number of results for  acute renal failure and acute kidney injury 
+* Compare counts of results a PubMed. For example, compare number of results for  acute renal failure and acute kidney injury
+* Find canonical terms and synonyms at  http://www.ncbi.nlm.nih.gov/mesh
+* Place synonymous concepts and abbreviations in parentheses
+
+## Flexibility and efficiency of use
+* _**Forms avoid drop downs unless needed for space**_ ([rationale](https://www.nngroup.com/articles/forms-vs-applications/))
+
+##Help and documentation
+* [Timing guidelines for exposing hidden content](https://www.nngroup.com/articles/timing-exposing-content/) 
+
+Does first content go to a summary, such as a chart or table, that is located on owner’s server?
+Does secondary content go to a longer document that is authoritative and evidence-based (based on a systematic literature review)?
+
+## Errors
+* Error prevention - are errors captured before form submission?
+* Error messages and recovery - are messages clear and helpful
+
+## Other items
+* Aesthetic and minimalist design
+* User control and freedom
+* Visibility of system status
+
