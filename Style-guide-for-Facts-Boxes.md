@@ -1,6 +1,15 @@
 ##Standards:
 * Names of project for retrieval by either browsing (front-loaded label) or searching (full words along with associated abbreviations and synonyms)
-* Navigation (including 'home' access), version, date, author
+* Navigation:
+ * Top nav menu: Top left is home icon/link ([rationale](https://www.nngroup.com/articles/centered-logos))
+ * Bottom row: "For patients:<br/>what's next", Help make us better, About (version/), References
+
+| For patients:<br/>What's next| Help us improve:<br/>Please collaborate | References | About | 
+|:-------------:|:-------------:|:-----:|:-----:|
+| Instructions to print result and take to health care provider | Instructions to contributing by using GitHub |    Citations to the current rule |Links date of last update and to a wiki page that lists team member. Note that team page does not display contents without GitHub login |
+
+
+* (including 'home' access), version, date, author
 * Date and summary of what's new at top; details and author at bottom
 * Method that allows tracking of whether the product was evoked
 
