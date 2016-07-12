@@ -1,3 +1,4 @@
+Template: http://openrules.github.io/template-facts-boxes-outline.html
 ##Standards:
 * Names of project for retrieval by either browsing (front-loaded label) or searching (full words along with associated abbreviations and synonyms)
 * Navigation:
