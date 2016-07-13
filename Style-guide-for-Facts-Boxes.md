@@ -3,7 +3,10 @@ Template: http://openrules.github.io/template-facts-boxes-outline.html
 * [AngularJS](https://angularjs.org/)
 
 ##Standards:
-* Names of project for retrieval by either browsing (front-loaded label) or searching (full words along with associated abbreviations and synonyms)
+* _**Names of projects should be**_ front-loaded by starting with  the "P" from pico and be followed with "i". Abbreviations and synonyms should be appended within parentheses. Examples:
+ * Breast cancer screening with mammography
+ * Cardiovascular disease prevention with statins
+ * Prostate cancer screening with the prostate-specific antigen (PSA) test
 * Navigation:
  * Top nav menu: Top left is home icon/link ([rationale](https://www.nngroup.com/articles/centered-logos))
  * Bottom row: "For patients:<br/>what's next", Help make us better, About (version/), References
