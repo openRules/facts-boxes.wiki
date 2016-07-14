@@ -2,15 +2,15 @@
 * This guide is based on principles at [Nielsen Norman Group](https://www.nngroup.com/articles/ten-usability-heuristics/) and [UTH-NCCD](https://sbmi.uth.edu/nccd/ehrusability/design/guidelines/Principles/)
 
 ##Consistency and standards:
-* _**Names of projects should be**_ front-loaded by starting with  the "P" from pico and be followed with "i". Abbreviations and synonyms should be appended within parentheses. Examples:
+* **Names of projects** should be front-loaded by starting with  the "P" from pico and be followed with "i". Abbreviations and synonyms should be appended within parentheses. Examples:
  * `Breast cancer screening with mammography`
  * `Cardiovascular disease prevention with statins`
  * `Prostate cancer screening with the prostate-specific antigen (PSA) test`
-* Version is displayed at bottom of results. Example: `<div id="version" style="position: absolute; bottom:5px;color:gray; font-size:smaller;width:100%;text-align:center">Last updates: style 02/02/2020; content 1/1/2001. Click 'About' for recent changes.</div>`
-* Link targets
+* **Versioning** is displayed at bottom of results. Example: `<div id="version" style="position: absolute; bottom:5px;color:gray; font-size:smaller;width:100%;text-align:center">Last updates: style 02/02/2020; content 1/1/2001. Click 'About' for recent changes.</div>`
+* **Links**
  * External websites use `target="_blank"` 
  * Local pages do not specify a target
-* Navigation:
+* **Navigation**
  * Top nav menu: Top left is home icon/link ([rationale](https://www.nngroup.com/articles/centered-logos))
  * Bottom row: "For patients:<br/>what's next", Help make us better, About (version/), References
 
