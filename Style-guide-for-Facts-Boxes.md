@@ -4,9 +4,10 @@ Template: http://openrules.github.io/template-facts-boxes-outline.html
 
 ##Standards:
 * _**Names of projects should be**_ front-loaded by starting with  the "P" from pico and be followed with "i". Abbreviations and synonyms should be appended within parentheses. Examples:
- * Breast cancer screening with mammography
- * Cardiovascular disease prevention with statins
- * Prostate cancer screening with the prostate-specific antigen (PSA) test
+ * `Breast cancer screening with mammography`
+ * `Cardiovascular disease prevention with statins`
+ * `Prostate cancer screening with the prostate-specific antigen (PSA) test`
+* Versioning, display at bottom of results. Example: `<div id="version" style="position: absolute; bottom:5px;color:gray; font-size:smaller;width:100%;text-align:center">Last updates: style 02/02/2020; content 1/1/2001. Click 'About' for recent changes.</div>`
 * Navigation:
  * Top nav menu: Top left is home icon/link ([rationale](https://www.nngroup.com/articles/centered-logos))
  * Bottom row: "For patients:<br/>what's next", Help make us better, About (version/), References
@@ -51,10 +52,12 @@ For help with picking best terminology:
 * Link destinations should
  * Primarily go to either a short popup, or else a summary, such as a chart or table, that is located on owner’s server?
  * Secondarily go to a longer document that is authoritative and evidence-based (based on a systematic literature review)?
+ * If a popup is used, place text in the title attribute with `title="blah, blah, blah"`. This will be picked up by [jquery-ui tooltip](https://jqueryui.com/tooltip/).
 
 Special case is links to citations:
 * Labels for links to citations should be in format of inline [Chicago Manual of Style](http://www.chicagomanualofstyle.org) and preferentially linked via [PMID or DOI](http://www.ncbi.nlm.nih.gov/pmc/pmctopmid). 
  * Color should be light blue, `color:#6DC6E7;`
+ * Example code: `<sup class="citation">(<a href="http://pubmed.gov/18838716" title="Click to retrieve source at PubMed" class="citation">USPSTF, 2008</a>)</sup>`
 
 ## Errors
 * Error prevention - are errors captured before form submission?
