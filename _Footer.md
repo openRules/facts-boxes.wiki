@@ -1,1 +1,1 @@
-[Authors](https://github.com/orgs/openRules/teams/facts-boxes/)
+[Authors](https://github.com/openRules/facts-boxes/wiki/Contact-us)
