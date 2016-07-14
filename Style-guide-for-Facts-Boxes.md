@@ -23,12 +23,11 @@ Template: http://openrules.github.io/template-facts-boxes-outline.html
 Names and labels:
 * Sort order (topical or alphabetical)
 * Front-loaded
+* Familiar to all likely users (see picking best terminology below)
 * Accurate
-* Familiar to all likely users
 * Comprehensive yet concise
-* Layering/revealing additional information such as explanations of help
-Details
-* https://www.nngroup.com/articles/recognition-and-recall/ 
+* Layering/revealing additional information (see linking to help below)
+Details at https://www.nngroup.com/articles/recognition-and-recall/ 
 
 ##Match between system and the real world
 For help with picking best terminology:
@@ -64,9 +63,7 @@ Special case is links to citations:
  * `<label for="race">Enter race/ethnicity:</label><select ng-model="race" name="race" required><option value="anglo">Anglo</option><option value="aa">African-American</option>
 </select><span ng-show="myForm.race.$untouched && myForm.race.$invalid"  class="required">*</span>`
  * `<div style="text-align:left"><label for="age">Your age:</label><input type="number" name="age" ng-model="age" min="35" max="99" required title="This decision aid applied to women older than 35 years"><span ng-show="myForm.age.$invalid"  class="required">*</span></div>`
-* Error messages and recovery - are messages clear and helpful
-
-[Guidelines](https://www.nngroup.com/articles/error-message-guidelines/)
+* Error messages and recovery - are messages clear and helpful per [guidelines](https://www.nngroup.com/articles/error-message-guidelines/)
 
 ## Other items
 * Aesthetic and minimalist design
