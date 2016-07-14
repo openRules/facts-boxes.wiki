@@ -46,7 +46,10 @@ For help with picking best terminology:
 
 ##Help and documentation
 * [Timing guidelines for exposing hidden content](https://www.nngroup.com/articles/timing-exposing-content/) 
-* Labels for links that indicate more information available: '`show`', '`explain`',  and maybe '`evidence`', '`source`'. As a last resort, a non-specific name can be used such as '`help`', '`information`'.
+* Labels for links that indicate more information available should ideally be a verb such as '`show`', '`explain`',  and maybe a noun such as '`evidence`', '`source`'. As a last resort, a non-specific name can be used such as '`help`', '`information`'. 
+ * Color should be dark blue, `color:#0022B4;`
+* Labels for links to citations should be in format of inline [Chicago Manual of Style](http://www.chicagomanualofstyle.org) and preferentially linked via [PMID or DOI](http://www.ncbi.nlm.nih.gov/pmc/pmctopmid). 
+ * Color should be light blue, `color:#6DC6E7;`
 * Link should primarily go to either a short popup, or else a summary, such as a chart or table, that is located on owner’s server?
 * Links should secondarily go to a longer document that is authoritative and evidence-based (based on a systematic literature review)?
 
