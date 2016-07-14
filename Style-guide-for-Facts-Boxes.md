@@ -1,6 +1,4 @@
-Template: http://openrules.github.io/template-facts-boxes-outline.html
-* [w3schools: JavaScript Form Validation](http://www.w3schools.com/js/js_validation.asp)
-* [AngularJS](https://angularjs.org/)
+Template that demonstrated best practice: http://openrules.github.io/template-facts-boxes-outline.html
 
 ##Standards:
 * _**Names of projects should be**_ front-loaded by starting with  the "P" from pico and be followed with "i". Abbreviations and synonyms should be appended within parentheses. Examples:
