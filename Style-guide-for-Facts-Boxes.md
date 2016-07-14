@@ -16,7 +16,7 @@
 
 | For patients:<br/>What's next| Help us improve:<br/>Please collaborate | References | About | 
 |:-------------:|:-------------:|:-----:|:-----:|
-| Instructions to print result and take to health care provider | Instructions to contributing by using GitHub |    Citations to the current rule |Links date of last update and to a wiki page that lists team member. Note that team page does not display contents without GitHub login |
+| Instructions to print result and take to health care provider | Instructions to contributing by using GitHub | Citations for the current rule |Links date of last update and to a wiki page that lists team member. Note that team page does not display contents without GitHub login. Includes Source code at GitHub; Manual for the R function; open issues; Authors |
 
 ##Recognition rather than recall
 Names and labels:
