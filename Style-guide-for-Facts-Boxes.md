@@ -8,6 +8,9 @@ Template: http://openrules.github.io/template-facts-boxes-outline.html
  * `Cardiovascular disease prevention with statins`
  * `Prostate cancer screening with the prostate-specific antigen (PSA) test`
 * Versioning, display at bottom of results. Example: `<div id="version" style="position: absolute; bottom:5px;color:gray; font-size:smaller;width:100%;text-align:center">Last updates: style 02/02/2020; content 1/1/2001. Click 'About' for recent changes.</div>`
+* Link targets
+ * External websites use `target="_blank"` 
+ * Local pages do not specify a target
 * Navigation:
  * Top nav menu: Top left is home icon/link ([rationale](https://www.nngroup.com/articles/centered-logos))
  * Bottom row: "For patients:<br/>what's next", Help make us better, About (version/), References
@@ -57,7 +60,7 @@ For help with picking best terminology:
 Special case is links to citations:
 * Labels for links to citations should be in format of inline [Chicago Manual of Style](http://www.chicagomanualofstyle.org) and preferentially linked via [PMID or DOI](http://www.ncbi.nlm.nih.gov/pmc/pmctopmid). 
  * Color should be light blue, `color:#6DC6E7;`
- * Example code: `<sup class="citation">(<a href="http://pubmed.gov/18838716" title="Click to retrieve source at PubMed" class="citation">USPSTF, 2008</a>)</sup>`
+ * Example code: `<sup class="citation">(<a href="http://pubmed.gov/18838716" title="Click to display source at PubMed in a new window" target="_blank" class="citation">USPSTF, 2008</a>)</sup>`
 
 ## Errors
 * Error prevention - are errors captured before form submission?
