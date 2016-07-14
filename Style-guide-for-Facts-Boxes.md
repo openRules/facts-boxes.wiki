@@ -41,14 +41,14 @@ For help with picking best terminology:
 [UTH-NCCD (Users' Language)](https://sbmi.uth.edu/nccd/ehrusability/design/guidelines/Principles/language.htm)
 
 ## Flexibility and efficiency of use
-* _**Forms avoid drop downs unless needed for space**_ ([rationale](https://www.nngroup.com/articles/forms-vs-applications/))
-* _**Numbers should be entered into textboxes**_ ([How](http://stackoverflow.com/questions/25825843/restrict-user-to-put-value-in-range-in-html-input-type-number))
+* Forms avoid drop downs unless needed for space ([rationale](https://www.nngroup.com/articles/forms-vs-applications/))
+* Numbers should be entered into textboxes ([How](http://stackoverflow.com/questions/25825843/restrict-user-to-put-value-in-range-in-html-input-type-number))
 
 ##Help and documentation
 * [Timing guidelines for exposing hidden content](https://www.nngroup.com/articles/timing-exposing-content/) 
-
-Does first content go to a summary, such as a chart or table, that is located on owner’s server?
-Does secondary content go to a longer document that is authoritative and evidence-based (based on a systematic literature review)?
+* Labels for links that indicate more information available: '`show`', '`explain`',  and maybe '`evidence`', '`source`'. As a last resort, a non-specific name can be used such as '`help`', '`information`'.
+* Link should primarily go to either a short popup, or else a summary, such as a chart or table, that is located on owner’s server?
+* Links should secondarily go to a longer document that is authoritative and evidence-based (based on a systematic literature review)?
 
 ## Errors
 * Error prevention - are errors captured before form submission?
