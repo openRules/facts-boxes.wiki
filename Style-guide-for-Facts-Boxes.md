@@ -7,7 +7,7 @@ Template: http://openrules.github.io/template-facts-boxes-outline.html
  * `Breast cancer screening with mammography`
  * `Cardiovascular disease prevention with statins`
  * `Prostate cancer screening with the prostate-specific antigen (PSA) test`
-* Versioning, display at bottom of results. Example: `<div id="version" style="position: absolute; bottom:5px;color:gray; font-size:smaller;width:100%;text-align:center">Last updates: style 02/02/2020; content 1/1/2001. Click 'About' for recent changes.</div>`
+* Version is displayed at bottom of results. Example: `<div id="version" style="position: absolute; bottom:5px;color:gray; font-size:smaller;width:100%;text-align:center">Last updates: style 02/02/2020; content 1/1/2001. Click 'About' for recent changes.</div>`
 * Link targets
  * External websites use `target="_blank"` 
  * Local pages do not specify a target
@@ -18,11 +18,6 @@ Template: http://openrules.github.io/template-facts-boxes-outline.html
 | For patients:<br/>What's next| Help us improve:<br/>Please collaborate | References | About | 
 |:-------------:|:-------------:|:-----:|:-----:|
 | Instructions to print result and take to health care provider | Instructions to contributing by using GitHub |    Citations to the current rule |Links date of last update and to a wiki page that lists team member. Note that team page does not display contents without GitHub login |
-
-
-* (including 'home' access), version, date, author
-* Date and summary of what's new at top; details and author at bottom
-* Method that allows tracking of whether the product was evoked
 
 ##Recognition rather than recall
 Names and labels:
@@ -63,7 +58,12 @@ Special case is links to citations:
  * Example code: `<sup class="citation">(<a href="http://pubmed.gov/18838716" title="Click to display source at PubMed in a new window" target="_blank" class="citation">USPSTF, 2008</a>)</sup>`
 
 ## Errors
-* Error prevention - are errors captured before form submission?
+* Error prevention is real-time using [AngularJS](https://angularjs.org/)([w3schools](http://www.w3schools.com/angular/angular_validation.asp)) and [HTML5](http://www.w3schools.com/js/js_validation.asp). Examples
+ * `<div><label for="free">Free text example:</label><input name="free" ng-model="free" required><span ng-show="myForm.free.$untouched && myForm.free.$invalid" class="required">*</span>`
+`</div>`
+ * `<label for="race">Enter race/ethnicity:</label><select ng-model="race" name="race" required><option value="anglo">Anglo</option><option value="aa">African-American</option>
+</select><span ng-show="myForm.race.$untouched && myForm.race.$invalid"  class="required">*</span>`
+ * `<div style="text-align:left"><label for="age">Your age:</label><input type="number" name="age" ng-model="age" min="35" max="99" required title="This decision aid applied to women older than 35 years"><span ng-show="myForm.age.$invalid"  class="required">*</span></div>`
 * Error messages and recovery - are messages clear and helpful
 
 [Guidelines](https://www.nngroup.com/articles/error-message-guidelines/)
