@@ -1,6 +1,7 @@
-Template that demonstrated best practice: http://openrules.github.io/template-facts-boxes-outline.html
+* [Template that demonstrates thus guide](http://openrules.github.io/template-facts-boxes-outline.html)
+* This guide is based on principles at [Nielsen Norman Group](https://www.nngroup.com/articles/ten-usability-heuristics/) and [UTH-NCCD](https://sbmi.uth.edu/nccd/ehrusability/design/guidelines/Principles/)
 
-##Standards:
+##Consistency and standards:
 * _**Names of projects should be**_ front-loaded by starting with  the "P" from pico and be followed with "i". Abbreviations and synonyms should be appended within parentheses. Examples:
  * `Breast cancer screening with mammography`
  * `Cardiovascular disease prevention with statins`
