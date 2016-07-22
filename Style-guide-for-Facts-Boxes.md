@@ -1,4 +1,4 @@
-* [Template that demonstrates thus guide](http://openrules.github.io/template-facts-boxes-outline.html)
+* [Template that demonstrates thus guide](http://openrules.github.io/template-facts-boxes-outline.html) ([edit](https://github.com/openRules/openRules.github.io/blob/master/template-facts-boxes-outline.html))
 * This guide is based on principles at [Nielsen Norman Group](https://www.nngroup.com/articles/ten-usability-heuristics/) and [UTH-NCCD](https://sbmi.uth.edu/nccd/ehrusability/design/guidelines/Principles/)
 
 ##Consistency and standards:
