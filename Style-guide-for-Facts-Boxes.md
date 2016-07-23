@@ -8,7 +8,7 @@
  * `Prostate cancer screening with the prostate-specific antigen (PSA) test`
 * **Versioning** is displayed at bottom of results. Example: `<div id="version" style="position: absolute; bottom:5px;color:gray; font-size:smaller;width:100%;text-align:center">Last updates: style 02/02/2020; content 1/1/2001. Click 'About' for recent changes.</div>`
 * **Links**
- * External websites use `target="_blank"` 
+ * External websites target an external window with an icon indicating this`<a href="http://pubmed.gov/26501536" title="Click to display source at PubMed in a new window" target="_blank" class="citation">ACS, 2015</a>&nbsp;<img src="https://raw.githubusercontent.com/openRules/openRules.github.io/master/images/External.svg.png" width="15" alt="opens in new window"/>` 
  * Local pages do not specify a target
 * **Navigation**
  * Top nav menu: Top left is home icon/link ([rationale](https://www.nngroup.com/articles/centered-logos))
