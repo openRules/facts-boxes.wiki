@@ -1,7 +1,7 @@
 * [Template that demonstrates thus guide](http://openrules.github.io/template-facts-boxes-outline.html) ([edit](https://github.com/openRules/openRules.github.io/blob/master/template-facts-boxes-outline.html))
 * This guide is based on principles at [Nielsen Norman Group](https://www.nngroup.com/articles/ten-usability-heuristics/) and [UTH-NCCD](https://sbmi.uth.edu/nccd/ehrusability/design/guidelines/Principles/)
 
-##Consistency and standards:
+## Consistency and standards:
 * **Names of projects** should be front-loaded by starting with  the "P" from pico and be followed with "i". Abbreviations and synonyms should be appended within parentheses. Examples:
  * `Breast cancer screening with mammography`
  * `Cardiovascular disease prevention with statins`
@@ -19,7 +19,7 @@
 |:-------------:|:-------------:|:-----:|:-----:|
 | Instructions to print result and take to health care provider | Instructions to contributing by using GitHub | Citations for the current rule |Links date of last update and to a wiki page that lists team member. Note that team page does not display contents without GitHub login. Includes Source code at GitHub; Manual for the R function; open issues; Authors |
 
-##Recognition rather than recall
+## Recognition rather than recall
 Names and labels:
 * Sort order (topical or alphabetical)
 * Front-loaded
@@ -29,7 +29,7 @@ Names and labels:
 * Layering/revealing additional information (see linking to help below)
 Details at https://www.nngroup.com/articles/recognition-and-recall/ 
 
-##Match between system and the real world
+## Match between system and the real world
 For help with picking best terminology:
 * To find what is most commonly used on the Internet
  * Compare counts of results at Google. For example, compare number of results for [acute renal failure](https://www.google.com/search?q=acute%20renal%20failure) and [acute kidney injury](https://www.google.com/search?q=acute+kidney+injury) 
@@ -42,7 +42,7 @@ For help with picking best terminology:
 * Forms avoid drop downs unless needed for space ([rationale](https://www.nngroup.com/articles/forms-vs-applications/))
 * Numbers should be entered into textboxes ([How](http://stackoverflow.com/questions/25825843/restrict-user-to-put-value-in-range-in-html-input-type-number))
 
-##Help and documentation
+## Help and documentation
 * [Timing guidelines for exposing hidden content](https://www.nngroup.com/articles/timing-exposing-content/) 
 * Labels for links that indicate more information available should ideally be a verb such as '`show`', '`explain`',  and maybe a noun such as '`evidence`', '`source`'. As a last resort, a non-specific name can be used such as '`help`', '`information`'. 
  * Color should be dark blue, `color:#0022B4;`
